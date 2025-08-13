@@ -1,0 +1,16 @@
+[package]
+name = "fund"
+version = "1.0.0"
+authors = []
+
+[addresses]
+crowdfunding="b90779bac6842fc98117b7f70a701eb25739048277a1cef6ea048130ee7fe34d"
+
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-core.git"
+rev = "aptos-framework-v1.8.2"
+subdir = "aptos-move/framework/aptos-framework"
+
+[dev-dependencies]
